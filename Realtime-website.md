@@ -116,3 +116,8 @@ Tijdens deze sprint heb ik met mijn groepje een goede samenwerking gehad. Wij he
 Wij hebben aan de hand van het project board gewerkt. Het project board is een fijne tool om gestructureerd aan het werk te gaan. Hiermee hebben wij ook gelijk de taken verdeeld en gekeken wat er nog moest gebeuren. In het board hebben wij ook de term MOSCOW gebruikt. Hiermee hebben wij in een overview naar het project gekeken om te zien wat er haalbaar was voor deze sprint. Er zijn bepaalde onderdelen die je ook terug ziet in de testfase waar wij als groepje nog niet aan toe zijn gekomen. Ook hebben wij verschillende leuke ideeën gehad om het project beter te maken maar helaas hebben wij deze functies ook naar voren moeten schuiven vanwege de tijd die wij hadden voor het project.
 
 [project board]
+
+Ook heb ik met mijn groepje veel kennis gedeeld. Wij hebben ons best gedaan om de elkaar alles te laten begrijpen en de code aan elkaar uitgelegd. 
+
+<img width="595" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/99941fe6-b71e-444c-aebc-51881ad84216">
+
