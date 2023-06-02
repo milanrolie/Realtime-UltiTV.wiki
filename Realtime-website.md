@@ -25,6 +25,8 @@ Bij het schetsenwilde ik vooral bekijken hoe de commentator het best de data kon
 
 Vervolgens heb ik gegeken naar een aantal subtiele animaties waarbij het idee was om de gebruiker mee te nemen in de data die te zien is op hetscherm. Door onderdelen van rechts naar links te laten vliegen ziet de gebruiker dat er een gebeurtenis is geweest.
 
+<img width="1003" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/b4bc82cf-54ec-4721-8355-416ca0292139">
+
 ## Het ontwerp
 <img width="1438" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/972cfd01-1d3b-46a4-8264-0cdb924f3144">
 
