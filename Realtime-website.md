@@ -85,6 +85,34 @@ De CSS van dit onderdeel was vrij simpel. Het toevoegen van een bepaalde functie
 
 Een uitdaging was dat de data die ingevoerd werd op de website nog niet bestaat op het moment dat er nog niets is ingevuld. Hierbij komt dus kijken dat de er data binnenkomt die ook gestyled moet worden. Ik heb geprobeerd deze data met animaties in te laten komen op het moment dat de data wordt ingevuld. Dit is helaas nog niet gelukt, wel zou dit een leuke uitdaging zijn voor de volgende UltiTV sprint.
 
+``` css
+ /* Spacing */
+    --innerSpacing: .5rem;
+    --outerSpacing: 1rem;
+
+    /* Colors */
+    --c-white: #FEFEFE;
+    --c-whiteColumns: #FEFEFE;
+    --c-lightGray: #f7f7f7;
+    --c-hoverGray: #f8f8f8;
+    --c-mediumGray: #eaeaea;
+    --c-darkGray: #afb0af;
+    --c-red: #D16950;
+    --c-blue: #6f82ed;
+    --c-green: #83CB69;
+    --c-yellow: #F0C737;
+    --c-dark: #252525;
+
+    --c-borderColor: rgba(149, 157, 165, 0.2);
+
+    /* Fonts */
+    --primaryFont: 'Outfit', sans-serif;
+    --secondairFont: 'Chakra Petch', sans-serif;
+}
+```
+
+Hier is een voorbeeld te zien van de variabelen die er zijn toegevoegd. 
+
 ## Greensock
 De functie die wij hebben toegevoegd maakt gebruik van animaties. Deze heb ik gerealiseerd met de GSAP Library. Hiermee heb ik soepele animaties gebruikt die aangeroepen kunnen worden door een functie in JS. Ik heb het op deze manier gedaan zodat de animaties makkelijk gelinkt kunnen worden aan de nieuwe live data die binnenkomt in het dashboard. 
 
