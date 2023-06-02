@@ -1,11 +1,14 @@
 # Analyseren
 
 ## Opdracht
-[kopie opdracht]
+Je maakt in deze leertaak een real-time applicatie waarmee mensen direct met elkaar in verbinding staan om te chatten, berichten te sturen, vragen te stellen, een chatbot te gebruiken, of iets anders.
 
 ## User story
+_Een commentator wil door middel van een melding zien door wie er een punt gemaakt is wanneer de score wordt ingevoerd._
 
 ## Defintion of done
+<img width="830" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/9b49af94-57fd-4c3c-8ebc-4694d679236b">
+
 
 ## Aanpak
 Tijdens de analysefase heb ik samen met mijn groepje gekeken wat wij deze sprint voor de opdrachtgever konden implementeren in ons dashboard. Wij hebben gekeken naar verschillende real-time functionaliteiten. Ook hebben wij gekeken naar het project board om te kijken welke van de onderdelen wij konden combineren deze sprint. 
@@ -23,16 +26,27 @@ Bij het schetsenwilde ik vooral bekijken hoe de commentator het best de data kon
 Vervolgens heb ik gegeken naar een aantal subtiele animaties waarbij het idee was om de gebruiker mee te nemen in de data die te zien is op hetscherm. Door onderdelen van rechts naar links te laten vliegen ziet de gebruiker dat er een gebeurtenis is geweest.
 
 ## Het ontwerp
-Het ontwerp van de functie is hieronder te zien.
-afbeelding ontwerp
+<img width="1438" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/972cfd01-1d3b-46a4-8264-0cdb924f3144">
+
+Het ontwerp van de functie is hieronder te zien. <br>
+<img width="321" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/54dac0a8-1c00-406b-a28b-8d5b0f6cf378">
+
+<img width="994" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/39261e80-66cc-48de-bb5b-6ca47c6afb13">
 
 ### Empty state
 De functie is weg gewerkt tot er iets gebeurd. Daarvoor is de functie in de empty state (hieronder te zien). Hier is er nog geen data ingevoerd dus wordt er nog niet weergegeven.
 
+<img width="303" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/c278a4e7-5209-47ad-9571-66917e254b73">
+
 ### Loading state
+
+<img width="459" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/2b243ff2-5e6f-4751-8aa4-3e1519e69f78">
 
 ### Ideal state
 In de ideal state is alle data zichtbaar. Het blok is de volledige grote en je kunt door alle content scrollen. Het is hierbij voor de 
+
+<img width="351" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/bb81cca8-3c1b-4e3c-a7a6-ebb1aacbeaab">
+
 
 # Bouwen
 
@@ -43,12 +57,26 @@ De CSS van dit onderdeel was vrij simpel. Het toevoegen van een bepaalde functie
 
 Een uitdaging was dat de data die ingevoerd werd op de website nog niet bestaat op het moment dat er nog niets is ingevuld. Hierbij komt dus kijken dat de er data binnenkomt die ook gestyled moet worden. Ik heb geprobeerd deze data met animaties in te laten komen op het moment dat de data wordt ingevuld. Dit is helaas nog niet gelukt, wel zou dit een leuke uitdaging zijn voor de volgende UltiTV sprint.
 
-
-
 ## Greensock
 De functie die wij hebben toegevoegd maakt gebruik van animaties. Deze heb ik gerealiseerd met de GSAP Library. Hiermee heb ik soepele animaties gebruikt die aangeroepen kunnen worden door een functie in JS. Ik heb het op deze manier gedaan zodat de animaties makkelijk gelinkt kunnen worden aan de nieuwe live data die binnenkomt in het dashboard. 
 
-[code gsap]
+``` javascript
+if (content = true) {
+
+gsap.from('.goal-scored', {
+    x: "700%",
+    delay: .2,
+    duration: .7,
+    ease: "circ.out"
+})
+
+gsap.from('.goal-time', {
+    x: "300%",
+    delay: .7,
+    duration: .8,
+    ease: "circ.out"
+})
+```
 
 ## Data
 Thomas is het data brein geweest dit project. Hij heeft het meeste ge
@@ -57,9 +85,6 @@ Thomas is het data brein geweest dit project. Hij heeft het meeste ge
 We hebben in één branch gewerkt. Omdat we meestal allemaal in een eigen partial werkte ging dit met weinig merge conflicten. GitHub zorgt er dus voor dat we onze code op één plek kunnen zetten. Doormiddel van Cyclic kunnen we de server omgeving runnen en een live versie van ons project publiceren.
 
 # Testen
-
-## User tests
-Wij hebben user t
 
 ## Lighthouse
 
@@ -72,6 +97,16 @@ In deze sprint heb ik contact gehad met de opdrachtgever. Ik heb met Tom gemaild
 
 ## Presenteren
 De presentatie die wij hebben gegeven was een succes. Milan was erg tevreden over het werk wat wij hebben opgeleverd. Hij heeft gezegd dat qua design het ontzettend goed in elkaar zit en is enthousiast over de functionaliteiten die wij hebben toegevoegd. Hij heeft nog een aantal feedback punten gegeven die wij mee kunnen nemen naar de volgende sprint die wij voor UltiTV doen.
+
+<img width="913" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/d931d54e-7848-4e50-a395-b55afafffd74">
+<img width="915" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/380aeddb-01a7-4810-8640-cfe547ff0a1d">
+<br>
+Ik sta er zelf helaas niet bij omdat ik de foto heb gemaakt.. :)
+<br>
+
+<img width="432" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/aad143eb-c622-483a-9946-bb448b822725">
+
+
 
 # Samenwerking
 Tijdens deze sprint heb ik met mijn groepje een goede samenwerking gehad. Wij hebben alles duidelijk met elkaar gecommuniceerd en het plan wat wij hadden neergezet ook nageleefd. Ik denk dat door de fijne samenwerking wij ver zijn gekomen in ons project.
