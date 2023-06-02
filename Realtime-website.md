@@ -6,7 +6,7 @@ Je maakt in deze leertaak een real-time applicatie waarmee mensen direct met elk
 ## User story
 _Een commentator wil door middel van een melding zien door wie er een punt gemaakt is wanneer de score wordt ingevoerd._
 
-## Defintion of done
+## Definition of done
 <img width="830" alt="image" src="https://github.com/milanrolie/Realtime-UltiTV/assets/112857190/9b49af94-57fd-4c3c-8ebc-4694d679236b">
 
 
