@@ -54,6 +54,32 @@ In de ideal state is alle data zichtbaar. Het blok is de volledige grote en je k
 
 ## HTML & JavaScript 
 
+```
+// Socket.IO logic
+io.on("connection", (socket) => {
+  console.log("User connected");
+
+  // Send the score history to the newly connected client
+  socket.emit("scoreHistory", scoreHistory);
+
+  // Listen for the player score event
+  socket.on("playerScore", (score) => {
+    console.log("Player score data:", score); // Log the data being sent
+
+    // Add the score to the score history array
+    scoreHistory.push(score);
+
+    // Emit the player score to all connected clients
+    io.emit("scoreUpdate", score);
+  });
+
+  // Disconnect event
+  socket.on("disconnect", () => {
+    console.log("User disconnected");
+  });
+});
+```
+
 ## CSS 
 De CSS van dit onderdeel was vrij simpel. Het toevoegen van een bepaalde functie op het moment dat er al een duidelijke huisstijl staat is erg makkelijk. Omdat wij een living styleguide en ontzettend veel variabelen hebben is het simpel om CSS toe te passen op HTML. Door de juiste classes te geven aan onderdelen wordt de CSS al op de juiste manier toegepast. 
 
@@ -80,17 +106,14 @@ gsap.from('.goal-time', {
 })
 ```
 
-## Data
-Thomas is het data brein geweest dit project. Hij heeft het meeste ge
-
 # Integreren
 We hebben in één branch gewerkt. Omdat we meestal allemaal in een eigen partial werkte ging dit met weinig merge conflicten. GitHub zorgt er dus voor dat we onze code op één plek kunnen zetten. Doormiddel van Cyclic kunnen we de server omgeving runnen en een live versie van ons project publiceren.
 
 # Testen
-
 ## Lighthouse
-
+Coming soon..
 ## Performance
+Coming soon..
 
 # Oplevering bij de opdrachtgever
 
