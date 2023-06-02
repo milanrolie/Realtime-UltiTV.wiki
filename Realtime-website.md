@@ -80,6 +80,27 @@ io.on("connection", (socket) => {
 });
 ```
 
+```
+function submitForm(event) {
+  event.preventDefault();
+
+  const teamScored = document.getElementById("teamScored").value;
+  const playerScore = document.getElementById("playerScored").value;
+  const playerAssist = document.getElementById("playerAssist").value;
+  const playerPasses = document.getElementById("playerPasses").value;
+
+  socket.emit("playerScore", { team: teamScored, score: playerScore, assist: playerAssist, passes: playerPasses });
+
+  document.getElementById("teamScored").value = "";
+  document.getElementById("playerScored").value = "";
+  document.getElementById("playerAssist").value = "";
+  document.getElementById("playerPasses").value = "";
+}
+```
+
+Hier is te zien hoe de data in de server wordt ontvangen doormiddel van een socket connectie.
+
+
 ## CSS 
 De CSS van dit onderdeel was vrij simpel. Het toevoegen van een bepaalde functie op het moment dat er al een duidelijke huisstijl staat is erg makkelijk. Omdat wij een living styleguide en ontzettend veel variabelen hebben is het simpel om CSS toe te passen op HTML. Door de juiste classes te geven aan onderdelen wordt de CSS al op de juiste manier toegepast. 
 
